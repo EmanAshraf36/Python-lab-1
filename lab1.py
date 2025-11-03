@@ -264,6 +264,7 @@ def contact_book_manager():
 
             if deleted:
                 print("Contact deleted!")
+                # loop over the file and if value not = deleted -> append
 
     choice, exit_var = 1, 6
     while choice != 6:
@@ -286,12 +287,6 @@ def contact_book_manager():
         if choice == 4:
             delete_contact(input("Enter contact name: "))
         #if choice == 5:
-
-
-
-
-
-
 
 
 def main():
